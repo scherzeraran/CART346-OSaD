@@ -69,10 +69,10 @@ const SCORES = [
       {
         "at": "0:00",
         "groups": "all",
-        "play": "demo/Harsh-rain",
-        "ratio": 1.0,
-        "fade": 15,
-        "level": 0.3
+        "play": "demo/calm-pad",
+        "ratio": 1.01,
+        "fade": 20,
+        "level": 0.45
       },
       {
         "at": "0:20",
@@ -132,6 +132,14 @@ const SCORES = [
         "glide": 30
       },
       {
+        "at": "1:40",
+        "groups": "CD",
+        "play": "demo/Harsh-rain",
+        "ratio": 1.0,
+        "fade": 20,
+        "level": 0.2
+      },
+      {
         "at": "1:45",
         "groups": "AB",
         "play": "demo/water-drip",
@@ -164,33 +172,37 @@ const SCORES = [
       {
         "at": "2:30",
         "groups": "A",
-        "play": "demo/bell",
+        "play": "demo/bell-broken",
         "loop": false,
-        "ratio": 1.02,
+        "fade": 10,
+        "ratio": 1.04,
         "level": 0.55
       },
       {
         "at": "2:33",
         "groups": "C",
-        "play": "demo/bell",
+        "play": "demo/bell-broken",
         "loop": false,
-        "ratio": 1.02,
+        "fade": 10,
+        "ratio": 1.04,
         "level": 0.55
       },
       {
         "at": "2:36",
         "groups": "B",
-        "play": "demo/bell",
+        "play": "demo/bell-broken",
         "loop": false,
-        "ratio": 1.02,
+        "fade": 10,
+        "ratio": 1.04,
         "level": 0.55
       },
       {
         "at": "2:39",
         "groups": "D",
-        "play": "demo/bell",
+        "play": "demo/bell-broken",
         "loop": false,
-        "ratio": 1.02,
+        "fade": 10,
+        "ratio": 1.04,
         "level": 0.55
       },
       {
