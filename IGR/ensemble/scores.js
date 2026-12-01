@@ -58,6 +58,197 @@ const PTC_CREDIT = 'The work has been produced with sounds that were originally 
 
 const SCORES = [
   {
+    title: 'Final Arans intro',
+    credit: 'Aran Scherzer',
+    groups: 4,
+    "events": [
+      {
+        "at": "0:00",
+        "spread": 1.0
+      },
+      {
+        "at": "0:00",
+        "groups": "all",
+        "play": "demo/Harsh-rain",
+        "ratio": 1.0,
+        "fade": 15,
+        "level": 0.3
+      },
+      {
+        "at": "0:20",
+        "groups": "AB",
+        "play": "demo/singing-bowl",
+        "ratio": 1.0,
+        "fade": 12,
+        "level": 0.3
+      },
+      {
+        "at": "0:40",
+        "groups": "A",
+        "play": "demo/bell",
+        "loop": false,
+        "level": 0.5
+      },
+      {
+        "at": "0:46",
+        "groups": "B",
+        "play": "demo/bell",
+        "loop": false,
+        "level": 0.5
+      },
+      {
+        "at": "0:52",
+        "groups": "C",
+        "play": "demo/bell",
+        "loop": false,
+        "level": 0.5
+      },
+      {
+        "at": "0:58",
+        "groups": "D",
+        "play": "demo/bell",
+        "loop": false,
+        "level": 0.5
+      },
+      {
+        "at": "1:05",
+        "groups": "CD",
+        "play": "demo/wave",
+        "ratio": 1.0,
+        "fade": 10,
+        "level": 0.35
+      },
+      {
+        "at": "1:10",
+        "groups": "CD",
+        "play": "demo/singing-bowl",
+        "ratio": 1.0,
+        "fade": 10,
+        "level": 0.3
+      },
+      {
+        "at": "1:25",
+        "spread": 1.002,
+        "glide": 30
+      },
+      {
+        "at": "1:45",
+        "groups": "AB",
+        "play": "demo/water-drip",
+        "ratio": 1.01,
+        "fade": 6,
+        "level": 0.4
+      },
+      {
+        "at": "2:05",
+        "groups": "CD",
+        "play": "demo/water-drip",
+        "ratio": 1.03,
+        "fade": 5,
+        "level": 0.45
+      },
+      {
+        "at": "2:05",
+        "groups": "AB",
+        "stop": "demo/singing-bowl",
+        "fade": 15
+      },
+      {
+        "at": "2:15",
+        "groups": "AB",
+        "play": "demo/wave",
+        "ratio": 1.005,
+        "fade": 10,
+        "level": 0.4
+      },
+      {
+        "at": "2:30",
+        "groups": "A",
+        "play": "demo/bell",
+        "loop": false,
+        "ratio": 1.02,
+        "level": 0.55
+      },
+      {
+        "at": "2:33",
+        "groups": "C",
+        "play": "demo/bell",
+        "loop": false,
+        "ratio": 1.02,
+        "level": 0.55
+      },
+      {
+        "at": "2:36",
+        "groups": "B",
+        "play": "demo/bell",
+        "loop": false,
+        "ratio": 1.02,
+        "level": 0.55
+      },
+      {
+        "at": "2:39",
+        "groups": "D",
+        "play": "demo/bell",
+        "loop": false,
+        "ratio": 1.02,
+        "level": 0.55
+      },
+      {
+        "at": "2:45",
+        "spread": 1.006,
+        "glide": 30
+      },
+      {
+        "at": "2:45",
+        "groups": "all",
+        "ratio": 1.01,
+        "glide": 20,
+        "sound": "demo/wave"
+      },
+      {
+        "at": "2:50",
+        "groups": "all",
+        "level": 0.5,
+        "fade": 25,
+        "sound": "demo/water-drip"
+      },
+      {
+        "at": "3:05",
+        "groups": "CD",
+        "stop": "demo/singing-bowl",
+        "fade": 15
+      },
+      {
+        "at": "3:12",
+        "groups": "all",
+        "stop": "demo/Harsh-rain",
+        "fade": 18
+      },
+      {
+        "at": "3:22",
+        "groups": "all",
+        "play": "demo/swell",
+        "loop": false,
+        "level": 0.6,
+        "fadeOut": 0.1
+      },
+      {
+        "at": "3:25",
+        "groups": "all",
+        "stop": "demo/water-drip",
+        "fade": 8
+      },
+      {
+        "at": "3:30",
+        "groups": "all",
+        "stop": "demo/wave",
+        "fade": 15
+      }
+    ],
+    "end": "3:45"
+  },
+
+  {
     title: 'C08 · Glass Weather',
     credit: 'Aran Scherzer',
     groups: 3,
